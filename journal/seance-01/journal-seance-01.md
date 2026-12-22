@@ -32,8 +32,8 @@ Une ligne par étape, remplie pendant le travail.
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-| | 1 | | | |
-| | 2 | | | |
+|15:22 | 1 |Squelette liste.html complété, 3 équipements saisis | Confusion entre les balises `<main>` et `<section>` | Compréhension de leurs rôles respectifs et de leurs différences sémantiques |
+|16:22 | 2 | formulaire.html complété |- | -|
 | | 3 | | | |
 | | 4 | | | |
 | | 5 | | | |
@@ -47,7 +47,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse : `id` identifie un élément d'une manière unique dans une page HTML, `name`definit le nom d'un champ utilisé lors de l'envoie d'un formulaire. `name` servira à PHP pour récuperer les données envoyées par le formulaire.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
