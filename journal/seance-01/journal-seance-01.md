@@ -34,7 +34,7 @@ Une ligne par étape, remplie pendant le travail.
 |---|---|---|---|---|
 |15:22 | 1 |Squelette liste.html complété, 3 équipements saisis | Confusion entre les balises `<main>` et `<section>` | Compréhension de leurs rôles respectifs et de leurs différences sémantiques |
 |16:22 | 2 | formulaire.html complété |- | -|
-| | 3 | | | |
+| 17:05 | 3 | iintegration de bootstrap | | |
 | | 4 | | | |
 | | 5 | | | |
 | | 6 | | | |
@@ -61,23 +61,22 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** (durée, résultat) :
-- **Prompt envoyé** :
-- **Réponse retenue** (résumé) :
+- **Partie / niveau** : Partie 3, Niveau 2
+- **Essai seul avant le prompt** (durée, résultat) : 3min, j'ai essayé avec container-fluid .me-md-3 
+- **Prompt envoyé** : 	comment faire un Contenu centré dans un conteneur, marges verticales cohérentes avec boostrap seulement?
+- **Réponse retenue** (résumé) : container : centre le contenu horizontalement et limite sa largeur. my-4 : ajoute des marges verticales (haut et bas).
 - **Réponse rejetée ou modifiée**, avec la raison :
-- **Vérification effectuée** (documentation, test dans le navigateur, validateur) :
-- **Apprentissage** (une phrase, avec vos mots) :
-
+- **Vérification effectuée** (documentation, test dans le navigateur, validateur) : documentation bootstrap dans space utilities, test dans les outils de développement.
+- **Apprentissage** (une phrase, avec vos mots) : container pour centrer horizontelement et my-4 ajoute une marge top bottom de taille 4 (bootstrap 1.5rem)
 ### Échange n° 2
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** :
-- **Prompt envoyé** :
-- **Réponse retenue** :
+- **Partie / niveau** : Partie 3, Niveau 2
+- **Essai seul avant le prompt** : 2min . Essaie avec text-center text-body-secondary
+- **Prompt envoyé** : Pied de page	Texte discret, centré, séparé du contenu
+- **Réponse retenue** : Discreet: text-body-secondary makes the text grey and small reduces its size. Centered: text-center. Separated from the content: border-top adds a line, and mt-4 adds space above it.
 - **Réponse rejetée ou modifiée** :
-- **Vérification effectuée** :
-- **Apprentissage** :
+- **Vérification effectuée** : test navigateur
+- **Apprentissage** : border-top ajoute une ligne pour la separation, small pour la discretion et les marges mt-4 py-3 mb-0 pour une espace coherente
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
