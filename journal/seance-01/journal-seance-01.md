@@ -35,7 +35,7 @@ Une ligne par étape, remplie pendant le travail.
 |15:22 | 1 |Squelette liste.html complété, 3 équipements saisis | Confusion entre les balises `<main>` et `<section>` | Compréhension de leurs rôles respectifs et de leurs différences sémantiques |
 |16:22 | 2 | formulaire.html complété |- | -|
 | 17:05 | 3 | iintegration de bootstrap | | |
-| | 4 | | | |
+| 17:30 | 4 | test responsive et correction du debordement tableau | - | - |
 | | 5 | | | |
 | | 6 | | | |
 
@@ -51,7 +51,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : la navigation se replie à 992px, la classe `navbar-expand-lg` commande ce seuil
 
 ---
 
