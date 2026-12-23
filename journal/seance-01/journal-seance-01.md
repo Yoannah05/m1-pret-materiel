@@ -34,9 +34,9 @@ Une ligne par étape, remplie pendant le travail.
 |---|---|---|---|---|
 |15:22 | 1 |Squelette liste.html complété, 3 équipements saisis | Confusion entre les balises `<main>` et `<section>` | Compréhension de leurs rôles respectifs et de leurs différences sémantiques |
 |16:22 | 2 | formulaire.html complété |- | -|
-| 17:05 | 3 | iintegration de bootstrap | | |
+| 17:05 | 3 | iintegration de bootstrap | - | - |
 | 17:30 | 4 | test responsive et correction du debordement tableau | - | - |
-| | 5 | | | |
+| 17:40 | 5 | construction de detail.html à partir du maquette  | - | - |
 | | 6 | | | |
 
 ### Questions posées par le TP
