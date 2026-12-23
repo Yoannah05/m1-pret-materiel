@@ -37,7 +37,7 @@ Une ligne par étape, remplie pendant le travail.
 | 17:05 | 3 | iintegration de bootstrap | - | - |
 | 17:30 | 4 | test responsive et correction du debordement tableau | - | - |
 | 17:40 | 5 | construction de detail.html à partir du maquette  | - | - |
-| | 6 | | | |
+| 18:10 | 6 | charte ITU en CSS | les couleurs ne change pas | utilsation de la version rgb |
 
 ### Questions posées par le TP
 
@@ -78,8 +78,19 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 - **Vérification effectuée** : test navigateur
 - **Apprentissage** : border-top ajoute une ligne pour la separation, small pour la discretion et les marges mt-4 py-3 mb-0 pour une espace coherente
 
-*(Dupliquez le bloc autant de fois que nécessaire.)*
+### Échange n° 3
 
+- **Partie / niveau** : Partie 6, Niveau 3
+- **Essai seul avant le prompt** : 5min . Essaie avec :root {--bs-primary: #222E76; --bs-secondary: #76B729;}
+- **Prompt envoyé** : "pourquoi dans ça ne donne pas la couleur avec 
+:root {
+  --bs-primary: #222E76;
+  --bs-secondary: #76B729;
+}"
+- **Réponse retenue** : "Bootstrap ne lit pas ces deux variables pour colorer vos boutons et vos fonds. La version compilée (celle du CDN) a calculé les couleurs à l'avance."
+- **Réponse rejetée ou modifiée** :
+- **Vérification effectuée** : test navigateur
+- **Apprentissage** : bootstrap utilise la version rgb pour calculé les couleurs à l'avance
 ---
 
 ## 4. Erreurs et corrections
@@ -92,8 +103,8 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ## 5. Défi de niveau 3 (si réalisé)
 
-- **Défi choisi** (A, B, C ou D) :
-- **Démarche suivie** :
+- **Défi choisi** (A, B, C ou D) : B, Charte ITU
+- **Démarche suivie** : recherche sur documentation bootstrap
 - **Résultat** (captures dans `journal/seance-01/captures/`) :
 - **Limites constatées** :
 
@@ -112,55 +123,56 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 **1. Quatre balises sémantiques de structure et leur rôle**
 
-> 
+> 1. `<header>` pour l en tete d'une page. 2. `<nav>` pour la navigation. 3. `<main>` pour le contenu principal de la page. 4. `<footer>` pied de page
+    
 
 **2. Pourquoi associer `label` et champ avec `for` et `id` ?**
 
-> 
+> pour identifier uniquement les elements
 
 **3. Effet de `col-md-6` à 500 px, puis à 900 px**
 
-> 
+> À 500 px chaque élément occupe toute la largeur, ils sont empilés. À 900 px chacun occupe la moitié de la ligne : deux éléments sont côte à côte.
 
 **4. Différence entre `container` et `container-fluid`**
 
-> 
+> container utilise 100% du width dependant de l'ecran, container-fluid utilise toujours 100% du width
 
 **5. Priorité entre `style.css` et Bootstrap pour une même propriété**
 
-> 
+> Cela dépend de celui qui a été chargé en premier.
 
 **6. Intérêt et coût d'un framework CSS**
 
-> 
+> Rapide, mais pas très personnalisable.
 
 ---
 
 ## 7. Bilan
 
-- **Une notion maintenant claire** :
-- **Une notion encore floue** :
-- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :
-- **Part du travail assistée par l'IA** (estimation en %) :
+- **Une notion maintenant claire** : html semantique, les classes bootstrap
+- **Une notion encore floue** : margin padding spacing bootstrap, input submit vs button
+- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) : 
+- **Part du travail assistée par l'IA** (estimation en %) : 8%
 - **Question à poser en début de séance 2** :
 
 ### Niveau perçu après la séance
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☐ | ☒ |
+| Formulaire HTML | ☐ | ☐ | ☐ | ☒ |
+| CSS (sélecteurs, boîte, priorité) | ☐ | ☒ | ☐ | ☐ |
+| Grille Bootstrap | ☐ | ☐ | ☒ | ☐ |
+| Tests responsive | ☐ | ☐ | ☐ | ☒ |
 
 ---
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Pages validées sans erreur
-- [ ] Numéro ETU renseigné en tête de journal
-- [ ] Journal placé dans `journal/seance-01/` du dépôt public
-- [ ] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
-- [ ] Sources placées dans `seance-01/`, commits poussés
-- [ ] Tag `seance-01` créé et poussé
+- [x] Pages validées sans erreur
+- [x] Numéro ETU renseigné en tête de journal
+- [x] Journal placé dans `journal/seance-01/` du dépôt public
+- [x] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
+- [x] Sources placées dans `seance-01/`, commits poussés
+- [x] Tag `seance-01` créé et poussé
