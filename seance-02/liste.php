@@ -1,3 +1,22 @@
+<?php
+require __DIR__ . '/inc/db.php';
+$pdo = connecter();
+$equipements = $pdo->query('SELECT * FROM equipements ORDER BY reference')->fetchAll();
+function classeEtat(string $etat): string
+{
+    switch (mb_strtolower(trim($etat))) {
+        case 'disponible':
+            return 'text-bg-success';  
+        case 'prêté':
+            return 'text-bg-warning';   
+        case 'en panne':
+            return 'text-bg-danger';      
+        default:
+            return 'text-bg-info'; 
+    };
+}
+?>
+
 <!DOCTYPE html>
 <html lang="fr">
 
@@ -55,30 +74,19 @@
                         </tr>
                     </thead>
                     <tbody>
+                         <?php 
+                         if (empty($equipements)) {
+                            echo '<tr><td colspan="4"> Aucun équipement </td></tr>';
+                         } else {
+                            foreach ($equipements as $eq): ?>
                         <tr>
-                            <td>VP-001</td>
-                            <td>Vidéoprojecteur</td>
-                            <td><span class="badge rounded-pill text-bg-success">Disponible</span></td>
-                            <td><a href="detail.php" class="btn btn-outline-primary">Voir</a></td>
+                            <td><?= e($eq['reference']) ?></td>
+                            <td><?= e($eq['designation']) ?></td>
+
+                            <td><span class="badge rounded-pill <?= classeEtat($eq['etat']) ?>"><?= e($eq['etat']) ?></span></td>
+                            <td><a class="btn btn-sm btn-outline-primary" href="detail.php?id=<?= (int) $eq['id'] ?>">Voir</a></td>
                         </tr>
-                        <tr>
-                            <td>VP-002</td>
-                            <td>Ordinateur portable</td>
-                            <td><span class="badge rounded-pill text-bg-warning">En prêt</span></td>
-                            <td><a href="detail.php" class="btn btn-outline-primary">Voir</a></td>
-                        </tr>
-                        <tr>
-                            <td>VP-003</td>
-                            <td>Écran</td>
-                            <td><span class="badge rounded-pill text-bg-danger">En panne</span></td>
-                            <td><a href="detail.php" class="btn btn-outline-primary">Voir</a></td>
-                        </tr>
-                        <tr>
-                            <td>VP-004</td>
-                            <td>Tablette</td>
-                            <td><span class="badge rounded-pill text-bg-success">Disponible</span></td>
-                            <td><a href="detail.php" class="btn btn-outline-primary">Voir</a></td>
-                        </tr>
+                        <?php endforeach;} ?>
                     </tbody>
                 </table>
             </div>
